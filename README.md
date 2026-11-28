@@ -10,7 +10,7 @@
 <p>
   <a href="https://www.linkedin.com/in/fhamid-aurnob-115a8915a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:fmaurnob0@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/FhamidAurnob/Portfolio_3D"><img src="https://img.shields.io/badge/Portfolio-3D%20site-7C3AED?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://fhamid.netlify.app"><img src="https://img.shields.io/badge/Portfolio-3D%20site-7C3AED?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.facebook.com/fahmid.muttaki"><img src="https://img.shields.io/badge/Facebook-Say%20hi-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
@@ -52,7 +52,7 @@ I build **native Android apps, fintech platforms and algorithmic trading systems
       <img src="https://img.shields.io/badge/React%20Admin-61DAFB?style=flat-square&logo=react&logoColor=black" />
     </td>
     <td width="50%" valign="top">
-      <h3>🌌 <a href="https://github.com/FhamidAurnob/Portfolio_3D">Portfolio 3D</a></h3>
+      <h3>🌌 <a href="https://github.com/FhamidAurnob/Portfolio_3D">Portfolio 3D</a> · <a href="https://fhamid.netlify.app">Live ↗</a></h3>
       <p>My interactive 3D portfolio. A rotating 3D scene, tilt cards, animated career timeline, project filters and live GitHub repo feed, all driven from a single content file and deployed on Netlify.</p>
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
