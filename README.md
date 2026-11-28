@@ -146,10 +146,6 @@ I build **native Android apps, fintech platforms and algorithmic trading systems
 
 <img width="80%" src="https://streak-stats.demolab.com?user=FhamidAurnob&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=3ddc84&currStreakLabel=22d3ee" alt="GitHub streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=FhamidAurnob&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=22d3ee&line=7c3aed&point=3ddc84&area=true" alt="Contribution graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=FhamidAurnob&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
-
 </div>
 
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
